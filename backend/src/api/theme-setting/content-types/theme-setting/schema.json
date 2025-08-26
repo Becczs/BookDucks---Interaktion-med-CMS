@@ -1,0 +1,22 @@
+{
+  "kind": "singleType",
+  "collectionName": "theme_settings",
+  "info": {
+    "singularName": "theme-setting",
+    "pluralName": "theme-settings",
+    "displayName": "ThemeSetting"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "theme": {
+      "type": "enumeration",
+      "enum": [
+        "light",
+        "dark",
+        "summer"
+      ]
+    }
+  }
+}
