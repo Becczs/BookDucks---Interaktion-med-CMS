@@ -1,0 +1,391 @@
+.theme-light {
+  --color-bg: #ffffff;
+  --color-text: #000000;
+  --header-bg: #578c5a;
+  --header-text: #ffffff;
+  --card-bg: #ffffff;
+  --card-border: #ddd;
+  --button-bg: #3f51b5;
+  --button-text: #ffffff;
+  --button-bg-hover: #303f9f;
+  --modal-bg: #ffffff;
+  --remove-btn-bg: #e74c3c;
+  --remove-btn-text: #ffffff;
+  --remove-btn-hover:#c0392b;
+  --auth-bg: #f9f9f9;
+}
+
+.theme-dark {
+  --color-bg: #121212;
+  --color-text: #f0f0f0;
+  --header-bg: #1e1e1e;
+  --header-text: #ffffff;
+  --card-bg: #1c1c1c;
+  --card-border: #333;
+  --button-bg: #4444aa;
+  --button-text: #ffffff;
+  --button-bg-hover: #222288;
+  --modal-bg: #2a2a2a;
+  --remove-btn-bg: #a93226;
+  --remove-btn-text: #ffffff;
+  --remove-btn-hover:#922b21;
+  --auth-bg: #1f1f1f;
+}
+
+.theme-summer {
+  --color-bg: #fff5e1;
+  --color-text: #e67e22;
+  --header-bg: #f39c12;
+  --header-text: #ffffff;
+  --card-bg: #fff9e6;
+  --card-border: #f1c40f;
+  --button-bg: #e67e22;
+  --button-text: #ffffff;
+  --button-bg-hover: #d35400;
+  --modal-bg: #fffaf0;
+  --remove-btn-bg: #e74c3c;
+  --remove-btn-text: #ffffff;
+  --remove-btn-hover:#c0392b;
+  --auth-bg: #fffde7;
+}
+
+:root {
+  --color-bg: #ffffff;
+  --color-text: #000000;
+  --header-bg: #578c5a;
+  --header-text: #ffffff;
+  --card-bg: #ffffff;
+  --card-border: #ddd;
+  --button-bg: #3f51b5;
+  --button-text: #ffffff;
+  --button-bg-hover: #303f9f;
+  --modal-bg: #ffffff;
+  --remove-btn-bg: #e74c3c;
+  --remove-btn-text: #ffffff;
+  --remove-btn-hover:#c0392b;
+  --auth-bg: #f9f9f9;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.site-header {
+  background-color: var(--header-bg);
+  padding: 1.5rem 0;
+}
+.site-header .logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: var(--header-text);
+  margin: 0;
+}
+.site-header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#nav-links {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+#nav-links a,
+#nav-links .username {
+  color: var(--header-text);
+  font-size: 1rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+#nav-links .username-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-left: auto;
+}
+#nav-links .username-wrapper i {
+  color: var(--header-text);
+  font-size: 1.1rem;
+}
+#nav-links .username-wrapper .username {
+  font-style: italic;
+  opacity: 0.9;
+}
+
+.hero {
+  background-image: url("http://localhost:1337/uploads/hero_a6f5362673.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+}
+.hero .hero-overlay {
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 12px;
+  padding: 2rem 3rem;
+  color: white;
+  text-align: center;
+  max-width: 600px;
+}
+.hero .hero-overlay h2 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+.hero .hero-overlay p {
+  font-size: 1.1rem;
+  margin: 0;
+  opacity: 0.9;
+}
+
+#book-list,
+.book-list {
+  display: flex;
+  gap: 2rem;
+  padding: 2rem 0;
+  flex-wrap: wrap;
+}
+
+.book-card {
+  background: var(--card-bg);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+  transition: transform 0.2s ease;
+  max-width: 200px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.book-card img {
+  width: 100%;
+  height: 280px;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.book-card h2 {
+  margin: 1rem 1rem 0.5rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  text-align: center;
+}
+.book-card p {
+  margin: 0 1rem 0.5rem;
+  font-size: 0.9rem;
+  text-align: center;
+}
+.book-card p strong {
+  font-weight: 600;
+}
+.book-card .book-actions {
+  margin: auto 1rem 1rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+.book-card .book-actions button {
+  flex: 1;
+  padding: 0.4rem 0.6rem;
+  font-size: 0.8rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: var(--button-bg);
+  color: var(--button-text);
+  transition: background-color 0.2s ease;
+}
+.book-card .book-actions button:hover {
+  background: var(--button-bg-hover);
+}
+.book-card .remove-btn {
+  margin: 1rem;
+  padding: 0.4rem 0.8rem;
+  background-color: var(--remove-btn-bg);
+  color: var(--remove-btn-text);
+  border: none;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+}
+.book-card .remove-btn:hover {
+  background-color: var(--remove-btn-hover);
+  transform: scale(1.03);
+}
+.book-card .remove-btn:active {
+  transform: scale(0.97);
+}
+
+.profile {
+  padding: 2rem 0;
+}
+.profile h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: var(--color-text);
+  text-align: center;
+}
+.profile .profile-section {
+  margin-bottom: 4rem;
+}
+.profile .profile-section h3 {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  border-left: 4px solid var(--button-bg);
+  padding-left: 1rem;
+  color: var(--color-text);
+}
+.profile .profile-section label {
+  font-weight: 600;
+  margin-right: 0.5rem;
+}
+.profile .profile-section select {
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  border: 1px solid var(--card-border);
+  background-color: var(--card-bg);
+  color: var(--color-text);
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+.profile .profile-section .book-list {
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+.profile .profile-section .empty-message {
+  text-align: center;
+  color: var(--color-text);
+  opacity: 0.7;
+  font-style: italic;
+  margin-top: 2rem;
+}
+
+.site-footer {
+  background-color: var(--header-bg);
+  color: var(--header-text);
+  padding: 1rem 0;
+  text-align: center;
+  font-size: 0.9rem;
+}
+.site-footer p {
+  margin: 0;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+.modal.hidden {
+  display: none;
+}
+.modal .modal-content {
+  background: var(--modal-bg);
+  padding: 2rem;
+  border-radius: 12px;
+  text-align: center;
+}
+.modal a {
+  display: block;
+  margin-top: 1rem;
+  color: var(--button-bg);
+  font-weight: bold;
+}
+.modal button {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background: var(--button-bg);
+  color: var(--button-text);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.auth {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background-color: var(--auth-bg);
+}
+.auth #auth-form {
+  background-color: var(--card-bg);
+  padding: 2.5rem 2rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  max-width: 420px;
+  width: 100%;
+  text-align: center;
+}
+.auth #auth-form h2 {
+  margin-bottom: 1.5rem;
+  font-size: 1.6rem;
+  color: var(--color-text);
+}
+.auth #auth-form input {
+  width: 93%;
+  padding: 0.75rem;
+  margin: 0.75rem 0;
+  border-radius: 8px;
+  border: 1px solid var(--card-border);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-size: 1rem;
+}
+.auth #auth-form input::-moz-placeholder {
+  color: #999;
+}
+.auth #auth-form input::placeholder {
+  color: #999;
+}
+.auth #auth-form button {
+  width: 100%;
+  padding: 0.75rem;
+  background-color: var(--button-bg);
+  color: var(--button-text);
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+.auth #auth-form button:hover {
+  background-color: var(--button-bg-hover);
+}
+.auth #auth-form p {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+.auth #auth-form p a {
+  color: var(--button-bg);
+  text-decoration: none;
+  font-weight: 500;
+}
+.auth #auth-form p a:hover {
+  text-decoration: underline;
+}
+.auth #auth-form .hidden {
+  display: none;
+}/*# sourceMappingURL=main.css.map */

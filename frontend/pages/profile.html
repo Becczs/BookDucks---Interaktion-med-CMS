@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <title>Min profil – BookDucks</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="../styles/main.css" />
+  <script src="../scripts/auth.js" defer></script>
+  <script src="../scripts/profile.js" defer></script>
+  <script type="module" src="../scripts/theme.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">BookDucks</h1>
+      <nav id="nav-links"></nav>
+    </div>
+  </header>
+
+  <main class="container profile">
+    <section class="profile-section">
+      <h2>📖 Att läsa-lista</h2>
+      <label for="sort-readlist">Sortera:</label>
+      <select id="sort-readlist">
+        <option value="title">Titel (A–Ö)</option>
+        <option value="author">Författare (A–Ö)</option>
+      </select>
+      <div class="book-list" id="readlist-books"></div>
+    </section>
+
+    <section class="profile-section">
+      <h2>⭐ Betygsatta böcker</h2>
+      <label for="sort-ratings">Sortera:</label>
+      <select id="sort-ratings">
+        <option value="title">Titel (A–Ö)</option>
+        <option value="author">Författare (A–Ö)</option>
+        <option value="score">Betyg (högst först)</option>
+      </select>
+      <div class="book-list" id="rated-books"></div>
+    </section>
+  </main>
+</body>
+</html>

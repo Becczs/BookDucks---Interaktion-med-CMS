@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BookDucks</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="styles/main.css" />
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="scripts/auth.js" defer></script>
+  <script src="scripts/index.js" defer></script>
+  <script type="module" src="scripts/theme.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">BookDucks</h1>
+      <nav id="nav-links"></nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-overlay">
+      <h2>Utforska tusentals böcker</h2>
+      <p>Hitta nya favoriter, betygsätt och spara dem till din läslista.</p>
+    </div>
+  </section>
+
+  <main id="book-list" class="container"></main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 BookDucks – Alla rättigheter förbehållna</p>
+    </div>
+  </footer>
+
+  <div id="login-modal" class="modal hidden">
+    <div class="modal-content">
+      <p>🔒 Du måste vara inloggad för att använda denna funktion.</p>
+      <a href="pages/login.html">👉 Gå till inloggning</a>
+      <button id="close-modal">Stäng</button>
+    </div>
+  </div>
+</body>
+</html>
